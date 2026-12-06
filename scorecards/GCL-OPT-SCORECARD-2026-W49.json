@@ -1,0 +1,1134 @@
+{
+  "$schema": "../schemas/optimality_scorecard.schema.json",
+  "claim_boundaries": {
+    "certification_claim_authorized": false,
+    "commercial_claim_authorized": false,
+    "deployment_claim_authorized": false,
+    "mathematical_claim_authorized": false,
+    "novelty_claim_authorized": false,
+    "organization_wide_conformance_authorized": false,
+    "production_claim_authorized": false
+  },
+  "deviations": [
+    {
+      "compensating_control": "Report unknown; do not coerce missing evidence to zero.",
+      "evidence": [
+        "workflow-run:47715504285"
+      ],
+      "expires_at": "2026-12-20T23:19:26Z",
+      "id": "GCL-OPT-UNKNOWN-UNPROTECTED-DEFAULT-BRANCHES",
+      "next_review": "2026-12-13T23:19:26Z",
+      "owner": "fyremael"
+    },
+    {
+      "compensating_control": "Report unknown; do not coerce missing evidence to zero.",
+      "evidence": [
+        "workflow-run:47715504285"
+      ],
+      "expires_at": "2026-12-20T23:19:26Z",
+      "id": "GCL-OPT-UNKNOWN-HUMAN-ACTIONS-PER-GOVERNED-DECISION",
+      "next_review": "2026-12-13T23:19:26Z",
+      "owner": "fyremael"
+    },
+    {
+      "compensating_control": "Report unknown; do not coerce missing evidence to zero.",
+      "evidence": [
+        "workflow-run:47715504285"
+      ],
+      "expires_at": "2026-12-20T23:19:26Z",
+      "id": "GCL-OPT-UNKNOWN-STRATEGIC-LANES-IN-PROGRESS",
+      "next_review": "2026-12-13T23:19:26Z",
+      "owner": "fyremael"
+    },
+    {
+      "compensating_control": "Report unknown; do not coerce missing evidence to zero.",
+      "evidence": [
+        "workflow-run:47715504285"
+      ],
+      "expires_at": "2026-12-20T23:19:26Z",
+      "id": "GCL-OPT-UNKNOWN-ACTIVE-ISSUES-WITHOUT-FINITE-NEXT-OBLIGATION",
+      "next_review": "2026-12-13T23:19:26Z",
+      "owner": "fyremael"
+    },
+    {
+      "compensating_control": "Report unknown; do not coerce missing evidence to zero.",
+      "evidence": [
+        "workflow-run:47715504285"
+      ],
+      "expires_at": "2026-12-20T23:19:26Z",
+      "id": "GCL-OPT-UNKNOWN-HANDOFFS-LACKING-EXACT-IDENTITIES",
+      "next_review": "2026-12-13T23:19:26Z",
+      "owner": "fyremael"
+    }
+  ],
+  "generated_at": "2026-12-06T23:19:26Z",
+  "generator": {
+    "app_slug": "gcl-council-clerk",
+    "repository": "grandchallenge/.github",
+    "run_id": "47715504285",
+    "workflow": ".github/workflows/weekly-optimality-scorecard.yml"
+  },
+  "measurement_window": {
+    "end": "2026-12-06T23:19:26Z",
+    "start": "2026-11-29T23:19:26Z"
+  },
+  "metrics": {
+    "active_issues_without_finite_next_obligation": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "unknown",
+      "target": {
+        "operator": "eq",
+        "value": 0
+      },
+      "unit": "issues",
+      "unknown": {
+        "deviation_id": "GCL-OPT-UNKNOWN-ACTIVE-ISSUES-WITHOUT-FINITE-NEXT-OBLIGATION",
+        "reason": "authoritative registry is deferred to revised phases 3-6"
+      }
+    },
+    "github_inferred_mathematical_claims": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [
+        "zero observations do not imply global mathematical correctness"
+      ],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "observed",
+      "target": {
+        "operator": "eq",
+        "value": 0
+      },
+      "unit": "validated_violations",
+      "value": 0.0
+    },
+    "handoffs_lacking_exact_identities": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "unknown",
+      "target": {
+        "operator": "eq",
+        "value": 0
+      },
+      "unit": "handoffs",
+      "unknown": {
+        "deviation_id": "GCL-OPT-UNKNOWN-HANDOFFS-LACKING-EXACT-IDENTITIES",
+        "reason": "authoritative registry is deferred to revised phases 3-6"
+      }
+    },
+    "human_actions_per_governed_decision": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "unknown",
+      "target": {
+        "operator": "eq",
+        "value": 1
+      },
+      "unit": "actions_per_decision",
+      "unknown": {
+        "deviation_id": "GCL-OPT-UNKNOWN-HUMAN-ACTIONS-PER-GOVERNED-DECISION",
+        "reason": "no governed decision receipt occurred in the measurement window"
+      }
+    },
+    "median_pr_decision_time_hours": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [
+        "bots",
+        "controlled external dependency with linked blocker"
+      ],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "derived",
+      "target": {
+        "operator": "lt",
+        "value": 48
+      },
+      "unit": "hours",
+      "value": 0.04986111111111111
+    },
+    "reproducible_governed_lifecycle": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "derived",
+      "target": {
+        "operator": "gte",
+        "value": 1
+      },
+      "unit": "admitted_demonstrations",
+      "value": 0.0
+    },
+    "status_contradictions": {
+      "evidence_references": [
+        "https://github.com/grandchallenge/gcl-standards/blob/9c587899023edaa57ca2f4b5f86f5e86de4643bb/evidence/coherence-reviews/GCL-STATUS-COHERENCE-001-coherence.json"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "derived",
+      "target": {
+        "operator": "eq",
+        "value": 0
+      },
+      "unit": "contradictions",
+      "value": 0.0
+    },
+    "strategic_lanes_in_progress": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "unknown",
+      "target": {
+        "operator": "lte",
+        "value": 3
+      },
+      "unit": "lanes",
+      "unknown": {
+        "deviation_id": "GCL-OPT-UNKNOWN-STRATEGIC-LANES-IN-PROGRESS",
+        "reason": "authoritative registry is deferred to revised phases 3-6"
+      }
+    },
+    "unprotected_default_branches": {
+      "evidence_references": [
+        "workflow-run:47715504285"
+      ],
+      "exact_source_heads": [
+        {
+          "commit_sha": "b141b5e02660c7f3671469d0c84a020623ae1b54",
+          "repository": "grandchallenge/.github"
+        },
+        {
+          "commit_sha": "412063b863c75b08743c74354ae8189d41c026a8",
+          "repository": "grandchallenge/ADAPTIVE-INTELLIGENCE-ATLAS"
+        },
+        {
+          "commit_sha": "3a515d90d83ed4c781405d1d3773f7fd722b4673",
+          "repository": "grandchallenge/AETHER"
+        },
+        {
+          "commit_sha": "677c58c47ca4e7737f871dfd7180379d11f776fb",
+          "repository": "grandchallenge/BUTTERFLY"
+        },
+        {
+          "commit_sha": "2870f50bafd759a8b64f3e76c6a679014112f637",
+          "repository": "grandchallenge/COEXIST"
+        },
+        {
+          "commit_sha": "c4e22fc3449b8d9e2f3a51ced822460f3ff17c68",
+          "repository": "grandchallenge/COMPUTATIONAL-DIFFICULTY-ATLAS"
+        },
+        {
+          "commit_sha": "aa58ee9e454fd41c3d55b02c9b98f9390e78129a",
+          "repository": "grandchallenge/CONTROL"
+        },
+        {
+          "commit_sha": "af02f8f654822e0fd3f032bc908de97c39c13158",
+          "repository": "grandchallenge/EXACT-SCALE"
+        },
+        {
+          "commit_sha": "a19c56a0a0ab78690e342b8059c51181947f298b",
+          "repository": "grandchallenge/gcl-public-web-preview"
+        },
+        {
+          "commit_sha": "9c587899023edaa57ca2f4b5f86f5e86de4643bb",
+          "repository": "grandchallenge/gcl-standards"
+        },
+        {
+          "commit_sha": "dad43d093454a3efd5fdffa3e549f9a62c72bd9d",
+          "repository": "grandchallenge/GCT-EXECUTIVE"
+        },
+        {
+          "commit_sha": "16bf4bf85d41f0ae584f383d399952f9e8616551",
+          "repository": "grandchallenge/GLOSS"
+        },
+        {
+          "commit_sha": "71e4fa2aed0301e2365d911847130da4ac073f04",
+          "repository": "grandchallenge/grandchallenge.github.io"
+        },
+        {
+          "commit_sha": "529637257df4ad1fa4572825085fdbc03f9fa023",
+          "repository": "grandchallenge/GSD"
+        },
+        {
+          "commit_sha": "0a8fef7455382585bd6ba20e25e1e5771aca8c2b",
+          "repository": "grandchallenge/INTELLECT"
+        },
+        {
+          "commit_sha": "f58ea9134a76be187238e5458998cc0ffffe3f6c",
+          "repository": "grandchallenge/lean-action"
+        },
+        {
+          "commit_sha": "f130cfbe9f9df76ee03b6292a4913bd2d9596d74",
+          "repository": "grandchallenge/MATH-PROGRAMME"
+        },
+        {
+          "commit_sha": "84f0b27d00a2d1c8d032db469c8229d2611d9a7a",
+          "repository": "grandchallenge/MATHCERT"
+        },
+        {
+          "commit_sha": "0a040f3ab7a0980ad5ffc6c493cdc4e7af31c2e6",
+          "repository": "grandchallenge/MATHFORGE"
+        },
+        {
+          "commit_sha": "0a21038654c18d880edf6b996f64f2f48d118047",
+          "repository": "grandchallenge/MATHSOLVE"
+        },
+        {
+          "commit_sha": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+          "repository": "grandchallenge/MODULUS"
+        },
+        {
+          "commit_sha": "ad5cddaf6601877ad860ff20f457234992bfc9e9",
+          "repository": "grandchallenge/QUANTUM-TECHNOLOGIES"
+        },
+        {
+          "commit_sha": "3b14eb219f5f755ebd3e48494fa04797d304a1f2",
+          "repository": "grandchallenge/TROVE-CURATA"
+        },
+        {
+          "commit_sha": "a0090f836daefa6db1d85472a854ce8531c661dc",
+          "repository": "grandchallenge/upload-pages-artifact"
+        }
+      ],
+      "exclusions": [],
+      "measurement_window": {
+        "end": "2026-12-06T23:19:26Z",
+        "start": "2026-11-29T23:19:26Z"
+      },
+      "status": "unknown",
+      "target": {
+        "operator": "eq",
+        "value": 0
+      },
+      "unit": "repositories",
+      "unknown": {
+        "deviation_id": "GCL-OPT-UNKNOWN-UNPROTECTED-DEFAULT-BRANCHES",
+        "reason": "one or more protection endpoints returned incomplete or forbidden evidence"
+      }
+    }
+  },
+  "record_id": "GCL-OPT-SCORECARD-2026-W49",
+  "schema_version": "1.0.0"
+}
