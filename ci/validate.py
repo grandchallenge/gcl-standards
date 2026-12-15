@@ -423,6 +423,7 @@ def validate() -> None:
     from agent_staffing import validate as validate_agent_staffing
     from gcl_id import validate as validate_gcl_id
     from gcl_cc import validate as validate_gcl_cc
+    from gcl_wlc import validate as validate_gcl_wlc
 
     validate_ghos_successor()
     validate_status_schemas()
@@ -434,6 +435,7 @@ def validate() -> None:
     validate_agent_staffing()
     validate_gcl_id()
     validate_gcl_cc()
+    validate_gcl_wlc()
 
     validate_regret_contract()
     validate_aether_evidence()

@@ -171,6 +171,10 @@ recorded in
 Canonical custody does not activate the standard or establish programme
 conformance.
 
+### GCL-WLC-001
+
+[Continuous workload lifecycle](standards/GCL-WLC-001.md) is a candidate engineering standard for cooperative drain, durable checkpoint, verified quiescence and reconciled resume. The [receipt schema](schemas/gcl_wlc_quiescence.schema.json) and [reference consistency check](ci/gcl_wlc.py) reject unsafe or stale receipt structures; live evidence verification remains mandatory. Candidate custody is not protected admission, deployment or estate-wide conformance. First intended consumers: CHAD/CONTROL and the continuous QTR controllers.
+
 ## Validation
 
 The protected workflow surface uses mandatory execution routing. See the

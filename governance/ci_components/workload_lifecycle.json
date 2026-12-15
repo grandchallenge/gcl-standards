@@ -1,0 +1,13 @@
+{
+  "contract_id": "GCL-CIR-001",
+  "version": "1.0.0",
+  "component_id": "workload_lifecycle",
+  "owner": "GCL continuous workload lifecycle standard",
+  "paths": {
+    "exact": ["standards/GCL-WLC-001.md", "schemas/gcl_wlc_quiescence.schema.json", "tests/test_gcl_wlc.py"],
+    "prefixes": [],
+    "test_prefixes": []
+  },
+  "depends_on": [],
+  "checks": ["standards-policy"]
+}
