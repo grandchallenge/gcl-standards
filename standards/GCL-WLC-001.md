@@ -39,6 +39,8 @@ CHAD maintenance is the first intended consumer. Retain existing unknown-process
 
 ## 4. Qualification
 
+The common quiescence receipt is specified in [the schema](../schemas/gcl_wlc_quiescence.schema.json). [The reference consistency check](../ci/gcl_wlc.py) binds it to independently observed current facts; it does not establish those facts. The accepted-unit inventory has one current authoritative disposition per logical assignment, with historical attempts retained in evidence custody. The generation is a positive monotonic integer per service; the request ID is unique for each observation.
+
 A coordinator must independently establish the complete affected-service and accepted-unit inventories, current generation, instance, source and freshness. Schema validity alone cannot prove those facts. Validate checkpoint content/compatibility and authoritative disposition references with existing service verifiers. A receipt is not certification or protected admission.
 
 Before unattended continuous execution of a new or materially changed service, test the deployed implementation:
